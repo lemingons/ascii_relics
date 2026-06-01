@@ -17,6 +17,7 @@ bitmapowej. Każdy efekt to osobny, samodzielny program.
 | `vector.asm` | Obracający się sześcian wireframe (pozycje liczone w kompilacji) |
 | `vector_rt.asm` | Ten sam sześcian, ale obrót i perspektywa liczone **w realtime** |
 | `vector_solid.asm` | Wypełniony sześcian z backface cullingiem |
+| `vector_rt2.asm` | Dwa przeciwbieżne sześciany naraz, oba liczone w realtime |
 | `hello.asm` | „Hello world" na start |
 
 ## Techniki
